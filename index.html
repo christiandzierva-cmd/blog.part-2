@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog</title>
+</head>
+
+<body>
+
+    <main>
+
+        <article>
+            <div>
+                <h2>Meu primeiro post</h2>
+
+                <p>
+                    Aqui eu escrevo meu texto do que eu quero falar.
+                </p>
+
+                <p class="artigo-autor">Por: Jamylle</p>
+
+                <button>❤️ <span>0</span></button>
+                <button>😞 <span>0</span></button>
+                <button>😊 <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="desenhoescola.png" alt="Logotipo de uma escola">
+
+            <div>
+                <h3>Meu segundo post</h3>
+
+                <p class="artigo-autor">Por: Jamylle</p>
+
+                <p>
+                    Aqui eu escrevo um texto sobre meu segundo post
+                    e curiosidades da área de tecnologia.
+                </p>
+
+                <button>❤️ <span>0</span></button>
+                <button>😞 <span>0</span></button>
+            </div>
+        </article>
+
+        <ol>
+            <li>Primeiro passo</li>
+            <li>Segundo passo</li>
+            <li>Terceiro passo</li>
+        </ol>
+
+    </main>
+
+    <script>
+        const botoes = document.querySelectorAll("button");
+
+        botoes.forEach(function (botao) {
+
+            let curtiu = false;
+
+            botao.addEventListener("click", function () {
+
+                console.log("Fui clicado!");
+
+                const texto = botao.querySelector("span");
+
+                if (curtiu === false) {
+                    texto.textContent = Number(texto.textContent) + 1;
+                    curtiu = true;
+                } else {
+                    texto.textContent = Number(texto.textContent) - 1;
+                    curtiu = false;
+                }
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
